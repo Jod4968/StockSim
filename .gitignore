@@ -1,0 +1,6 @@
+build/
+.env
+data/wallet.txt
+data/portfolio.txt
+data/transactions.txt
+
